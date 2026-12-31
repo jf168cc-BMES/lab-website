@@ -30,7 +30,7 @@ members:
     photo: "static/img/people/ming-han-li.jpg"
   - name: "Yu-Hsuan Chen"
     role: {en: "Ph.D. Student", zh: "博士生"}
-    initials: "YC"
+    photo: "static/img/people/yu-hsuan-chen.jpg"
   - name: "Yi-Ling Chen"
     role: {en: "M.S. Student", zh: "碩士生"}
     photo: "static/img/people/yi-ling-chen.jpg"
@@ -40,7 +40,7 @@ members:
     photo: "static/img/people/rui-xu-chang.jpg"
   - name: "Chia-Ke Chang"
     role: {en: "M.S. Student", zh: "碩士生"}
-    initials: "CC"
+    photo: "static/img/people/chia-ke-chang.jpg"
   - name: "Wen-Ze Chang"
     role: {en: "Undergraduate Student", zh: "大學部學生"}
     photo: "static/img/people/wen-ze-chang.jpg"
