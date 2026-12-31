@@ -6,6 +6,13 @@ meta:
 heading: {en: "News", zh: "消息"}
 more_label: {en: "Details", zh: "詳細內容"}
 items:
+  - date: "2026-12"
+    title:
+      en: "23rd National Innovation Award"
+      zh: "獲第 23 屆國家新創獎"
+    text:
+      en: "The lab received the 23rd National Innovation Award (Academic Innovation)."
+      zh: "實驗室獲得第 23 屆國家新創獎（學研新創獎）。"
   - date: "2026-04"
     title:
       en: "2026 TEEP research program open for applications"
