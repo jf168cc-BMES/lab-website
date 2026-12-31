@@ -36,7 +36,6 @@ members:
     photo: "static/img/people/yi-ling-chen.jpg"
   - name: "Rui-Xu Chang"
     role: {en: "M.S. Student", zh: "碩士生"}
-    topic: {en: "Magnetic nano-complexes for gene delivery; cancer therapy. Manager of the cell culture room (BSL2).", zh: "磁性奈米複合物基因遞送、癌症治療。細胞培養室（BSL2）管理人。"}
     photo: "static/img/people/rui-xu-chang.jpg"
   - name: "Chia-Ke Chang"
     role: {en: "M.S. Student", zh: "碩士生"}
