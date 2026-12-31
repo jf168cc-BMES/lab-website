@@ -22,7 +22,7 @@ pi:
     - {en: "CNSI Postdoctoral Fellow, Chemistry and Biochemistry, University of California, Los Angeles", zh: "加州大學洛杉磯分校 化學與生物化學系 CNSI 博士後研究員"}
   awards_label: {en: "Honors", zh: "獲獎"}
   awards:
-    - {year: 2026, en: "23rd National Innovation Award (Academic Innovation)", zh: "第 23 屆國家新創獎（學研新創獎）"}
+    - {year: 2026, en: "23rd National Innovation Award", zh: "第 23 屆國家新創獎"}
     - {year: 2026, en: "Prof. Chau-Jen Lee Research Scholar Award", zh: "李昭仁教授生醫工程研究學者獎"}
     - {year: 2023, en: "Future Tech Award (National Science and Technology Council)", zh: "未來科技獎"}
     - {year: 2023, en: "Prof. Chau-Jen Lee Biomedical Engineering Award", zh: "李昭仁教授生醫工程獎"}
