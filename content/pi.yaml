@@ -24,10 +24,10 @@ pi:
   awards:
     - {year: 2026, en: "23rd National Innovation Award (Academic Innovation)", zh: "第 23 屆國家新創獎（學研新創獎）"}
     - {year: 2026, en: "Prof. Chau-Jen Lee Research Scholar Award", zh: "李昭仁教授生醫工程研究學者獎"}
-    - {year: 2023, en: "Future Tech Award", zh: "未來科技獎"}
+    - {year: 2023, en: "Future Tech Award (National Science and Technology Council)", zh: "未來科技獎"}
     - {year: 2023, en: "Prof. Chau-Jen Lee Biomedical Engineering Award", zh: "李昭仁教授生醫工程獎"}
     - {year: 2022, en: "19th National Innovation Excellence Award", zh: "第 19 屆國家新創精進獎"}
     - {year: 2022, en: "Excellent Teaching Award, College of Nuclear Science, NTHU", zh: "清華大學原子科學院傑出教學獎"}
-    - {year: 2021, en: "Future Tech Award", zh: "未來科技獎"}
+    - {year: 2021, en: "Future Tech Award (National Science and Technology Council)", zh: "未來科技獎"}
     - {year: 2020, en: "17th National Innovation Award", zh: "第 17 屆國家新創獎"}
   links_label: {en: "Profiles", zh: "學術檔案"}
